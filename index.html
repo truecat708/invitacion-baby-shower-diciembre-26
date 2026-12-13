@@ -3,61 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e8f0f4">
+  <meta name="theme-color" content="#f4d36f">
   <meta name="description" content="Te invitamos a celebrar la llegada de nuestro bebé. 26 de diciembre, 6:00 p. m.">
-  <title>Una dulce espera | Baby shower</title>
+  <title>Un día de miel y amor | Baby shower</title>
   <style>
-    :root{--ink:#574435;--gold:#e9c77f}
+    :root{--ink:#574435;--gold:#e5b64f;--honey:#f5d477;--leaf:#879562}
     *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 12% 18%,#e6eff3 0,transparent 35%),radial-gradient(ellipse at 88% 80%,#f2e7dc 0,transparent 32%),#fffaf3}
+    body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 12% 18%,#f8e9b9 0,transparent 35%),radial-gradient(ellipse at 88% 80%,#e8edda 0,transparent 32%),#fff9e9}
     button,a{font:inherit}
     .page{min-height:100vh;padding:24px 16px 40px;display:grid;place-items:center;overflow:hidden;position:relative}
-    .spark{position:absolute;color:#dfbd72;opacity:.75;animation:twinkle 3s ease-in-out infinite alternate}.s1{top:8%;left:10%;font-size:30px}.s2{top:18%;right:9%;font-size:22px;animation-delay:.7s}.s3{bottom:13%;left:8%;font-size:25px;animation-delay:1.2s}.s4{bottom:23%;right:11%;font-size:34px;animation-delay:.4s}
+    .decor{position:absolute;z-index:0;pointer-events:none;filter:drop-shadow(0 5px 5px #806b3426)}.honey{top:9%;left:8%;font-size:38px;animation:float 5s ease-in-out infinite}.bee-one{top:17%;right:9%;font-size:25px;animation:buzz 7s ease-in-out infinite}.leaf-one{bottom:16%;left:8%;font-size:34px;animation:sway 5s ease-in-out infinite}.flower{bottom:10%;right:9%;font-size:31px;animation:float 6s ease-in-out infinite reverse}
     @keyframes twinkle{to{transform:rotate(22deg) scale(1.2);opacity:1}}
     @keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(2deg)}}
     @keyframes sway{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2deg) translateY(-5px)}}
+    @keyframes buzz{0%,100%{transform:translate(0,0) rotate(-5deg)}25%{transform:translate(-9px,-7px) rotate(4deg)}55%{transform:translate(4px,-12px) rotate(-2deg)}80%{transform:translate(9px,-3px) rotate(5deg)}}
     @keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-    @keyframes breathe{0%,100%{box-shadow:0 5px 16px #789db522}50%{box-shadow:0 8px 24px #789db555}}
-    .card{width:min(100%,520px);min-height:700px;padding:24px 28px 30px;border:1px solid rgba(155,132,105,.17);border-radius:260px 260px 30px 30px;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(255,250,242,.96));box-shadow:0 24px 80px rgba(88,76,61,.13);text-align:center;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
-    .card:before{content:'';position:absolute;inset:12px;border:1px solid rgba(190,165,130,.25);border-radius:250px 250px 22px 22px;pointer-events:none}
+    @keyframes breathe{0%,100%{box-shadow:0 5px 16px #c28d2a22}50%{box-shadow:0 8px 24px #c28d2a55}}
+    .card{width:min(100%,520px);min-height:700px;padding:24px 28px 30px;border:1px solid rgba(177,139,62,.22);border-radius:260px 260px 30px 30px;background:radial-gradient(ellipse at 50% 0%,rgba(255,244,204,.76),transparent 54%),linear-gradient(180deg,rgba(255,255,255,.94),rgba(255,250,232,.97));box-shadow:0 24px 80px rgba(88,76,61,.13);text-align:center;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+    .card:before{content:'';position:absolute;inset:12px;border:1px solid rgba(190,155,83,.32);border-radius:250px 250px 22px 22px;pointer-events:none}
+    .card:after{content:'';position:absolute;width:220px;height:220px;right:-90px;top:-75px;border-radius:50%;background:radial-gradient(circle,#f2d57933 0 3px,transparent 4px);background-size:27px 24px;opacity:.8;pointer-events:none;mask-image:radial-gradient(circle,#000,transparent 70%)}
     .content{position:relative;z-index:1;width:100%;transition:opacity .6s,transform .6s}.intro{display:flex;flex-direction:column;align-items:center;gap:12px;animation:enter .9s ease-out both}.intro[hidden]{display:none}.details:not([hidden]){animation:enter .85s ease-out both}
-    .cloud{font-size:66px;line-height:1;filter:drop-shadow(0 8px 8px #d5e0e6);margin-bottom:6px;animation:float 5s ease-in-out infinite}
-    .eyebrow{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#7a7569;margin:0 0 15px}
-    h1{font-size:clamp(44px,11vw,70px);font-weight:400;font-style:italic;line-height:.98;color:#745237;margin:0 0 14px}
-    .sub{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#8a7762;margin:0 0 10px}
+    .honey-scene{display:flex;align-items:center;justify-content:center;gap:12px;font-size:45px;line-height:1;filter:drop-shadow(0 6px 6px #b58b3b33);margin-bottom:8px}.honey-scene .jar{display:inline-block;animation:float 4.7s ease-in-out infinite}.honey-scene .bee{display:inline-block;font-size:25px;animation:buzz 6s ease-in-out infinite}
+    .eyebrow{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#7c704c;margin:0 0 15px}
+    h1{font-size:clamp(44px,11vw,70px);font-weight:400;font-style:italic;line-height:.98;color:#76532c;margin:0 0 14px}
+    .sub{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#817447;margin:0 0 10px}
     .lead{font-size:18px;line-height:1.6;margin:0 auto 22px;max-width:330px}
-    .date{font-family:Arial,sans-serif;color:#6b90a8;font-size:21px;line-height:1.45;margin:20px 0 5px}
+    .date{font-family:Arial,sans-serif;color:#7e692f;font-size:21px;line-height:1.45;margin:20px 0 5px}
     .address{font-size:16px;line-height:1.55;margin:9px auto 18px;max-width:340px}
     .divider{height:1px;width:62px;background:var(--gold);margin:15px auto}
     .countdown{display:flex;justify-content:center;gap:9px;margin:17px auto 22px;font-family:Arial,sans-serif}
-    .unit{min-width:62px;padding:10px 6px;border-radius:15px;background:#edf3f4;color:#62819a}.unit b{display:block;font-size:23px;font-weight:500}.unit span{font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+    .unit{min-width:62px;padding:10px 6px;border-radius:15px;background:#f7edce;color:#75602f}.unit b{display:block;font-size:23px;font-weight:500}.unit span{font-size:9px;letter-spacing:.12em;text-transform:uppercase}
     .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:12px}
     .btn{border:0;border-radius:999px;padding:12px 17px;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.04em}
-    .btn:hover{transform:translateY(-2px);box-shadow:0 7px 18px #8a79612b}.primary{background:#789db5;color:white}.soft{background:#f0e9df;color:#675541}.tiny{font-size:11px;color:#8d8275;margin-top:20px}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 7px 18px #8a79612b}.primary{background:#dcae41;color:#493b24}.soft{background:#f0e9df;color:#675541}.tiny{font-size:11px;color:#8d8275;margin-top:20px}
     .intro .primary{animation:breathe 4s ease-in-out infinite}
-    .music{position:fixed;right:16px;bottom:16px;z-index:3;border:1px solid #d5e1e4;background:#fffffff0;color:#55768a;border-radius:30px;padding:11px 15px;box-shadow:0 5px 20px #00000012;cursor:pointer;font:12px Arial,sans-serif}
-    .bear{font-size:45px;margin:0 0 10px;filter:drop-shadow(0 3px 3px #cbbca6);display:inline-block;animation:sway 4.5s ease-in-out infinite;transform-origin:bottom center}
+    .music{position:fixed;right:16px;bottom:16px;z-index:3;border:1px solid #e8d9ad;background:#fffdf4f2;color:#78602d;border-radius:30px;padding:11px 15px;box-shadow:0 5px 20px #00000012;cursor:pointer;font:12px Arial,sans-serif}
+    .bear{font-size:51px;margin:0 0 10px;filter:drop-shadow(0 3px 3px #b79b6a);display:inline-block;animation:sway 4.5s ease-in-out infinite;transform-origin:bottom center}
+    .honey-pot{display:inline-block;font-size:34px;margin-left:8px;animation:float 5.2s ease-in-out infinite reverse}
     @media(max-width:430px){.page{padding:10px}.card{min-height:calc(100svh - 20px);padding:35px 22px;border-radius:190px 190px 25px 25px}.card:before{border-radius:180px 180px 18px 18px}.lead{font-size:16px}.date{font-size:19px}.address{font-size:15px}.unit{min-width:55px}.music{right:12px;bottom:12px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
   </style>
 </head>
 <body>
   <main class="page">
-    <span class="spark s1" aria-hidden="true">✦</span><span class="spark s2" aria-hidden="true">✧</span><span class="spark s3" aria-hidden="true">✦</span><span class="spark s4" aria-hidden="true">✧</span>
+    <span class="decor honey" aria-hidden="true">🍯</span><span class="decor bee-one" aria-hidden="true">🐝</span><span class="decor leaf-one" aria-hidden="true">🍃</span><span class="decor flower" aria-hidden="true">🌼</span>
     <section class="card" aria-label="Invitación de baby shower">
       <div class="content intro" id="intro">
-        <div class="cloud" aria-hidden="true">☁️</div>
-        <p class="eyebrow">Una dulce espera está por terminar</p>
+        <div class="honey-scene" aria-hidden="true"><span class="bee">🐝</span><span class="jar">🍯</span><span class="bee">🐝</span></div>
+        <p class="eyebrow">Un día de miel, ternura y alegría</p>
         <h1>Baby<br>Shower</h1>
         <p class="lead">Con mucha alegría queremos celebrar la llegada de nuestro pequeño. ¡Acompáñanos en este día tan especial!</p>
         <button class="btn primary" id="open" type="button">Abrir invitación ✨</button>
         <p class="tiny">Toca para descubrir todos los detalles</p>
       </div>
       <div class="content details" id="details" hidden>
-        <div class="bear" aria-hidden="true">🧸</div>
+        <div aria-hidden="true"><span class="bear">🐻</span><span class="honey-pot">🍯</span></div>
         <p class="eyebrow">Con mucho cariño, te invitamos a celebrar</p>
         <h1>Baby<br>Shower</h1>
-        <p class="sub">En honor a nuestro bebé</p>
+        <p class="sub">Un pequeño tesoro viene en camino</p>
         <div class="divider"></div>
         <p class="lead">Un pequeño milagro está en camino y queremos compartir contigo la alegría de su llegada.</p>
         <p class="date"><strong>Sábado, 26 de diciembre</strong><br>6:00 de la tarde</p>
