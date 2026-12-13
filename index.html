@@ -7,17 +7,21 @@
   <meta name="description" content="Te invitamos a celebrar la llegada de nuestro bebé. 26 de diciembre, 6:00 p. m.">
   <title>Una dulce espera | Baby shower</title>
   <style>
-    :root{--ink:#574435;--blue:#8baec5;--blue-deep:#668ba5;--cream:#fffaf1;--gold:#e9c77f;--pink:#ead9d0}
+    :root{--ink:#574435;--gold:#e9c77f}
     *{box-sizing:border-box}
     body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 12% 18%,#e6eff3 0,transparent 35%),radial-gradient(ellipse at 88% 80%,#f2e7dc 0,transparent 32%),#fffaf3}
     button,a{font:inherit}
     .page{min-height:100vh;padding:24px 16px 40px;display:grid;place-items:center;overflow:hidden;position:relative}
     .spark{position:absolute;color:#dfbd72;opacity:.75;animation:twinkle 3s ease-in-out infinite alternate}.s1{top:8%;left:10%;font-size:30px}.s2{top:18%;right:9%;font-size:22px;animation-delay:.7s}.s3{bottom:13%;left:8%;font-size:25px;animation-delay:1.2s}.s4{bottom:23%;right:11%;font-size:34px;animation-delay:.4s}
     @keyframes twinkle{to{transform:rotate(22deg) scale(1.2);opacity:1}}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(2deg)}}
+    @keyframes sway{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2deg) translateY(-5px)}}
+    @keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes breathe{0%,100%{box-shadow:0 5px 16px #789db522}50%{box-shadow:0 8px 24px #789db555}}
     .card{width:min(100%,520px);min-height:700px;padding:24px 28px 30px;border:1px solid rgba(155,132,105,.17);border-radius:260px 260px 30px 30px;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(255,250,242,.96));box-shadow:0 24px 80px rgba(88,76,61,.13);text-align:center;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
     .card:before{content:'';position:absolute;inset:12px;border:1px solid rgba(190,165,130,.25);border-radius:250px 250px 22px 22px;pointer-events:none}
-    .content{position:relative;z-index:1;width:100%;transition:opacity .6s,transform .6s}.intro{display:flex;flex-direction:column;align-items:center;gap:12px}.intro[hidden]{display:none}
-    .cloud{font-size:66px;line-height:1;filter:drop-shadow(0 8px 8px #d5e0e6);margin-bottom:6px}
+    .content{position:relative;z-index:1;width:100%;transition:opacity .6s,transform .6s}.intro{display:flex;flex-direction:column;align-items:center;gap:12px;animation:enter .9s ease-out both}.intro[hidden]{display:none}.details:not([hidden]){animation:enter .85s ease-out both}
+    .cloud{font-size:66px;line-height:1;filter:drop-shadow(0 8px 8px #d5e0e6);margin-bottom:6px;animation:float 5s ease-in-out infinite}
     .eyebrow{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#7a7569;margin:0 0 15px}
     h1{font-size:clamp(44px,11vw,70px);font-weight:400;font-style:italic;line-height:.98;color:#745237;margin:0 0 14px}
     .sub{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#8a7762;margin:0 0 10px}
@@ -30,8 +34,9 @@
     .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:12px}
     .btn{border:0;border-radius:999px;padding:12px 17px;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.04em}
     .btn:hover{transform:translateY(-2px);box-shadow:0 7px 18px #8a79612b}.primary{background:#789db5;color:white}.soft{background:#f0e9df;color:#675541}.tiny{font-size:11px;color:#8d8275;margin-top:20px}
+    .intro .primary{animation:breathe 4s ease-in-out infinite}
     .music{position:fixed;right:16px;bottom:16px;z-index:3;border:1px solid #d5e1e4;background:#fffffff0;color:#55768a;border-radius:30px;padding:11px 15px;box-shadow:0 5px 20px #00000012;cursor:pointer;font:12px Arial,sans-serif}
-    .bear{font-size:45px;margin:0 0 10px;filter:drop-shadow(0 3px 3px #cbbca6)}
+    .bear{font-size:45px;margin:0 0 10px;filter:drop-shadow(0 3px 3px #cbbca6);display:inline-block;animation:sway 4.5s ease-in-out infinite;transform-origin:bottom center}
     @media(max-width:430px){.page{padding:10px}.card{min-height:calc(100svh - 20px);padding:35px 22px;border-radius:190px 190px 25px 25px}.card:before{border-radius:180px 180px 18px 18px}.lead{font-size:16px}.date{font-size:19px}.address{font-size:15px}.unit{min-width:55px}.music{right:12px;bottom:12px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
   </style>
@@ -63,7 +68,6 @@
         <p class="address"><strong>Dirección</strong><br>Av. Cascanueces, esquina con calle Azaleas<br><small>Referencia: Av. Cascanueces con Av. Colectora</small></p>
         <div class="actions">
           <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Av.+Cascanueces+esquina+calle+Azaleas+Av.+Colectora" target="_blank" rel="noopener">Ver ubicación en Google Maps ↗</a>
-          <button class="btn soft" id="share" type="button">Compartir invitación</button>
         </div>
         <p class="tiny">¡Nos encantará celebrar contigo! 💙</p>
       </div>
@@ -93,17 +97,6 @@
     }
     updateCountdown();
     setInterval(updateCountdown, 1000);
-
-    document.getElementById('share').addEventListener('click', async () => {
-      const data = {title: document.title, text: '¡Te invitamos al baby shower! Sábado 26 de diciembre a las 6:00 p. m.', url: location.href};
-      if (navigator.share) await navigator.share(data);
-      else if (navigator.clipboard) {
-        await navigator.clipboard.writeText(location.href);
-        const button = document.getElementById('share');
-        button.textContent = '¡Enlace copiado!';
-        setTimeout(() => button.textContent = 'Compartir invitación', 2200);
-      } else window.prompt('Copia este enlace para compartir la invitación:', location.href);
-    });
 
     let audioContext, musicTimer, noteIndex = 0;
     const notes = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880, 698.46];
